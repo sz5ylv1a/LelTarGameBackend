@@ -30,7 +30,7 @@ builder.Services.AddEndpointsApiExplorer();
 
 builder.Services.AddSwaggerGen(c =>
 {
-	c.SwaggerDoc("v2", new OpenApiInfo { Title = "Lel.tar Backend API", Version = "v2.0.1" });
+	c.SwaggerDoc("v2", new OpenApiInfo { Title = "Lel.tar Backend API", Version = "v2.0.2" });
 	c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme
 	{
 		Name = "Authorization",
